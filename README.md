@@ -1,4 +1,3 @@
-# just basic to do list for myself 
 
 <!DOCTYPE html>
 <html lang="en">
